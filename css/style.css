@@ -1,0 +1,405 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+html{
+    behavior: smooth;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+li{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+/* .................header Start..................... */
+header{
+    height: 100vh;
+    background-image: url(../imgs/header/home_bg.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: scroll;
+    position: relative;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+ nav img{
+    width: 100px;
+    margin-left: 90px;
+}
+nav ul{
+    display: flex;
+    gap: 25px;
+    margin-right: 100px;
+    font-weight: 700;
+    font-size: 20px;
+}
+.contant{
+    height: 75%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.contant h2{
+    color: white;
+    font-size: 40px;
+}
+.contant span{
+    color: orange;
+}
+.contant p{
+    font-size: 15px;
+    font-weight:500 ;
+    color: white;
+    margin: 20px 0px 40px;
+}
+button{
+    transition: all 200ms ease-in-out;
+}
+button:hover{
+    background-color: yellow;
+    color: black;
+}
+.btn{
+    border: none;
+    color: white;
+    background: transparent;
+    padding: 15px 35px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+.btn-primary{
+    border: solid 2px black;
+    font-size: 15px;
+    font-weight: 600;
+}
+header::before{
+    content: " ";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+header *{
+    z-index: 10;
+}
+/* ......................header end........................... */
+/* ........................food lover start...................... */
+.container{
+    width: 80%;
+    margin: auto;
+    display: flex;
+    margin-top: 20px;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+.tert h2{
+    font-size: 30px;
+    margin: 20px 0px;
+    text-align: center;
+}
+.tert p{
+    letter-spacing: 1px;
+    margin: 20px 0px;
+    text-align: center;
+}
+.text-cont p{
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+.btn button{
+    background-color: black;
+    color: white;
+    padding: 15px 35px;
+    border-radius: 18px;
+    margin: 20px 0px;
+    cursor: pointer;
+    box-shadow: 2px 2px 0px 0px red;
+    transition: all 200ms ease-in-out;
+}
+.btn button:hover{
+    background-color: rgb(255, 0, 0);
+    color: rgb(0, 0, 0);
+}
+/* ............................food lover end................... */
+/* ...................spcial offers start......................... */
+.back{
+    background-image: url(../imgs/spciall/offer-background.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: scroll;
+}
+.text-offers h2{
+    text-align: center;
+    font-size: 35px;
+    color: orange;
+    padding-top: 25px;
+}
+.text-offers p{
+    text-align: center;
+    color: white;
+    margin-top: 18px;
+}
+.photos{
+    display: flex;
+    width: 80%;
+    margin: auto;
+    padding: 40px 0px;
+    gap: 15px;
+}
+.photos img{
+    width: 55%;
+}
+.pasta-offers{
+    text-align: center;
+}
+.veger-offfers{
+    text-align: center;
+}
+.gluten-offers{
+    text-align: center;
+}
+.text-pasta{
+    color: white;
+}
+.text-pasta h4{
+    padding: 10px 0px;
+}
+.text-pasta p{
+    padding: 5px 0px;
+}
+span{
+    color: orange;
+}
+.photos img{
+    transition: all 1s ease-in-out;
+}
+.photos img:hover{
+    rotate: 360deg;
+}
+/*............................. special offer end........................ */
+/* ..........................menu start............................... */
+.hommee{
+    width: 1100px;
+    margin: auto;
+}
+.text-menu h2{
+    text-align: center;
+    font-size: 30px;
+    margin-top: 50px;
+}
+.text-menu p{
+    text-align: center;
+    margin-top: 10px;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+.item img{
+    width: 80px;
+    border-radius: 50%;
+    transition: all 1s ease-in-out;
+}
+.item img:hover{
+    rotate: 360deg;
+}
+.item{
+    display: flex;
+    padding: 20px;
+} 
+.item p{
+    margin-left: 10px;
+}
+.item h4{
+    position: relative;
+    border-bottom: 2px dotted black;
+    padding: 10px;
+    margin-left: 10px;
+}
+.item span{
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+.hommee{
+    display: flex;
+    justify-content: space-between;
+}
+.btb{
+    margin-bottom: 40px ;
+}
+.btb button{
+    padding: 15px 34px;
+    margin-left: 590px;
+    border: none;
+    background-color: orange;
+    color: white;
+    border-radius: 15px;
+    transition: all 300ms ease-in-out;
+}
+.btb button:hover{
+    background-color: black;
+    color: orange;
+}
+/* ......................lunch start..................................... */
+.photo-lunch{
+    background-image: url(../imgs/eat/daytime_bg.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+}
+.parentt{
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+    padding: 25px 0px;
+}
+.ite{
+    text-align: center;
+    color: white;
+}
+.ite h3{
+    padding-top: 10px;
+}
+.ite p{
+    padding-top: 10px;
+    font-weight: 700;
+}
+/*........................... lunch end............................. */
+/* ...................food galary start.............................. */
+.photo-gallary{
+    background-image: url(../imgs/eat/offer-background.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: scroll;
+    padding: 25px 0px;
+}
+.text-Gallary h2{
+    text-align: center;
+    font-size: 30px;
+    padding: 30px 0px;
+    color: white;
+    
+}
+.parenttt{
+    display: flex;
+    width: 80%;
+    margin: auto;
+    gap: 30px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.parenttt img{
+    height: 200px;
+    width: 25%;
+}
+/* .......................food galary end.............................. */
+/* .................form start......................................... */
+.contact{
+    background-color: #fff;
+    padding: 5rem 0;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+.contact .contanir{
+    max-width: 1100px;
+    /* margin-right: 220px; */
+    background-color: #f4f2ed;
+    padding: 50px;
+}
+.contanir .contact-content{
+    /* text-align: center; */
+    margin: auto;
+}
+.contact .contact-content{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.contact .contact-info{
+    width: 50%;
+}
+form{
+    width: 50%;
+    margin-left: 200px;
+   
+}
+.contact .contact-info div{
+    margin: 30px 0;
+    /* line-height: 1.7; */
+}
+.contact .contact-info h3{
+    font-size: 28px;
+    color: #383848;
+    margin-bottom: 10px;
+}
+.contact .contact-info p{
+    color: #9a9a9a;
+}
+.contact .contact-info p i{
+    color: #e4b95b;
+    
+    padding: 10px;
+    font-size: 20px;
+}
+.contact .contact-info a i{
+    color: #fff;
+    background-color:#383848;
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 50%;
+}
+.contact .contact-info a i:hover{
+    background-color: #e4b95b;
+    color: #383848;
+}
+form input {
+    display: block;
+    width: 100%;
+    padding: 20px 15px;
+    margin: 20px 0;
+    border: none;
+    background-color:#e3e2dd ;
+}
+form textarea{
+      display: block;
+    width: 100%;
+    padding: 20px 15px;
+    margin: 20px 0;
+    border: none;
+    background-color:#e3e2dd ;
+}
+form button{
+    background-color:#e4b95b ;
+    color: #fff;
+    border-radius: 20px;
+    padding: 15px 25px;
+}
+form button:hover{
+    color: #e4b95b;
+    background-color:#fff;
+    box-shadow: 3px 3px 3px 3px #e4b95b;
+     transition:all 500ms  ease-in-out;
+}
+/* ..................form end...........................................*/
+/*........................... footer.................................. */
+.we{
+    text-align: center;
+    margin: 20px;
+}
+/* ..................footer end.................................. */
